@@ -1,0 +1,1 @@
+The amount of data stored and provided by the extension "t3quotes" is relative limited, also the classic version of the extension was programmed by Kasper Skårhøj but it seems that he never spent too much time on it and that the usage of the extension was quite limited too.
