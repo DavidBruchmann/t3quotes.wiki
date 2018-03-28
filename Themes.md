@@ -1,1 +1,5 @@
-The amount of data stored and provided by the extension "t3quotes" is relative limited, also the classic version of the extension was programmed by Kasper Skårhøj but it seems that he never spent too much time on it and that the usage of the extension was quite limited too.
+## Adjusting the choice for a theme
+A theme is chosen by adjusting the path to the templates.  
+For the provided themes this can be done just by changing the name (as part of several paths) in the constant-editor.
+
+The folder-structure is a bit uncommon for TYPO3 as usually there never exist the folders `themes` beside concrete sub-folders.
